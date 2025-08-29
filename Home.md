@@ -63,7 +63,7 @@ Evidencia de la configuración del entorno de desarrollo de cada integrante.
 
 📚 Ale Corva | [Abrir](https://drive.google.com/drive/folders/1Y7BdehhdzzcflBqZJv_Oh8yFk746eW-W?usp=share_link) |
 
-📚[Guillén Jonathan](https://github.com/tuUsuario/tuRepo/blob/main/docs/Capturas/Jonathan%20Eduardo%20Guillén.pdf)
+📚[Guillén Jonathan](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/Jonathan%20Eduardo%20Guill%C3%A9n.pdf)
 
 📚[Moya Verónica](https://www.google.com/search?q=docs/capturas/Veronica%2520Moya.pdf)
 
