@@ -56,12 +56,7 @@ El desarrollo se guiará por una metodología de Sprints, comenzando con la conf
   </tbody>
 </table>
 
-## Secciones de la Documentación
-[[Estructura del Sitio y Plan de Menú]]: Detalla la arquitectura de la información, las páginas clave y el menú de navegación principal.
 
-[[Roles y Responsabilidades]]: Define las tareas y el rol de cada miembro del equipo durante el proyecto.
-
-[[Modelo de Proyecto ABP]]: Describe la estructura formal que se seguirá para la documentación y presentación del proyecto.
 
 ## Capturas
 Evidencia de la configuración del entorno de desarrollo de cada integrante.
