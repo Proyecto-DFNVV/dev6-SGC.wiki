@@ -8,56 +8,6 @@ El desarrollo se guiará por una metodología de Sprints, comenzando con la conf
 
 ## 👨‍💻 Equipo
 <table>
-  <thead>
-    <tr>
-      <th>Nombre</th>
-      <th>Email</th>
-      <th>Rol</th>
-      <th>GitHub</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Corvalán Alejandro</td>
-      <td>alejandromcorva@gmail.com</td>
-      <td><img src="[https://img.shields.io/badge/Líder%20de%20Proyecto-4B0082?style=for-the-badge](https://www.google.com/search?q=https://img.shields.io/badge/L%C3%ADder%2520de%2520Proyecto-4B0082%3Fstyle%3Dfor-the-badge)" alt="Líder de Proyecto" /></td>
-      <td><a href="https://github.com/Corval-LC">Corval-LC</a></td>
-    </tr>
-    <tr>
-      <td>Guillén Jonathan</td>
-      <td>jonathan.guillen@mi.unc.edu.ar</td>
-      <td><img src="[https://img.shields.io/badge/QA%20%26%20Tester-DC143C?style=for-the-badge](https://www.google.com/search?q=https://img.shields.io/badge/QA%2520%2526%2520Tester-DC143C%3Fstyle%3Dfor-the-badge)" alt="QA & Tester" /></td>
-      <td><a href="https://github.com/JG-UNC">JG-UNC</a></td>
-    </tr>
-    <tr>
-      <td>Moya Verónica</td>
-      <td>vero.moya@gmail.com</td>
-      <td><img src="https://img.shields.io/badge/Scrum%20master-2E8B57?style=for-the-badge" alt="Scrum master" /></td>
-      <td><a href="https://github.com/Veromoya95">Veromoya95</a></td>
-    </tr>
-    <tr>
-      <td>Ruzzi Valeria</td>
-      <td>valeriaruzzi@gmail.com</td>
-      <td><img src="[https://img.shields.io/badge/Diseño%20%26%20Contenido-DAA520?style=for-the-badge](https://www.google.com/search?q=https://img.shields.io/badge/Dise%C3%B1o%2520%2526%2520Contenido-DAA520%3Fstyle%3Dfor-the-badge)" alt="Diseño & Contenido" /></td>
-      <td><a href="https://github.com/valer05">valer05</a></td>
-    </tr>
-    <tr>
-      <td>Salvo Daniela</td>
-      <td>daniela7salvo@gmail.com</td>
-      <td><img src="[https://img.shields.io/badge/Diseño%20%26%20Contenido-DAA520?style=for-the-badge](https://www.google.com/search?q=https://img.shields.io/badge/Dise%C3%B1o%2520%2526%2520Contenido-DAA520%3Fstyle%3Dfor-the-badge)" alt="Diseño & Contenido" /></td>
-      <td><a href="https://github.com/DanipSal">DanipSal</a></td>
-    </tr>
-    <tr>
-      <td>Velasco Gonzalo</td>
-      <td>gonzalo.velasco@mi.unc.edu.ar</td>
-      <td><img src="[https://img.shields.io/badge/QA%20%26%20Tester-4682B4?style=for-the-badge](https://www.google.com/search?q=https://img.shields.io/badge/QA%2520%2526%2520Tester-4682B4%3Fstyle%3Dfor-the-badge)" alt="QA & Tester" /></td>
-      <td><a href="https://github.com/g0niii">g0niii</a></td>
-    </tr>
-  </tbody>
-</table>
-
-
-<table>
   <thead>
     <tr>
       <th>Nombre</th>
