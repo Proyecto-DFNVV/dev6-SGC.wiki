@@ -71,7 +71,7 @@ Evidencia de la configuración del entorno de desarrollo de cada integrante.
 
 📚[Salvo Daniela](https://www.google.com/search?q=docs/capturas/Daniela%2520Salvo.pdf)
 
-📚[Velasco Gonzalo](https://www.google.com/search?q=docs/capturas/Gonzalo%2520Velasco.pdf)
+📚[Velasco Gonzalo](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/Gonzalo%20Velasco%20Sprint%200.pdf)
 
 
 
