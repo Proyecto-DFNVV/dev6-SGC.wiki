@@ -61,6 +61,6 @@ Delimitado por la duración del proyecto, con entregas parciales por Sprint.
 El producto final será un sitio web de portafolio totalmente funcional, publicado en línea y ajustado a los requerimientos de la consigna. Este proyecto se plantea como una demostración práctica de las competencias del equipo en gestión de contenidos y desarrollo web con WordPress. Asimismo, se espera que el resultado no solo cumpla con los objetivos planteados, sino que también funcione como una herramienta de referencia para futuros proyectos, reflejando el aprendizaje, la organización y la capacidad de aplicar los conocimientos adquiridos durante el proceso.
 
 **BIBLIOGRAFÍA**
-- Instituto Superior Politécnico de Córdoba. (2025). Introducción a los sistemas de gestión de contenidos. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura TSDWAD.
+- Instituto Superior Politécnico de Córdoba. (2025). Introducción a los sistemas de gestión de contenidos. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura Superior en Desarrollo web y aplicaciones móviles.
 
-- Instituto Superior Politécnico de Córdoba. (2025). WordPress básico. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura TSDWAD.
+- Instituto Superior Politécnico de Córdoba. (2025). WordPress básico. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura Superior en Desarrollo web y aplicaciones móviles.
