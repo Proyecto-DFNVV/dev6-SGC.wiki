@@ -63,7 +63,7 @@ Evidencia de la configuración del entorno de desarrollo de cada integrante.
 
 📚 Ale Corva | [Abrir](https://drive.google.com/drive/folders/1Y7BdehhdzzcflBqZJv_Oh8yFk746eW-W?usp=share_link) |
 
-📚[Guillén Jonathan](.docs/capturas/Jonathan%2520Guillen.pdf)
+📚[Guillén Jonathan](.docs/Capturas/Jonathan Eduardo Guillén.pdf)
 
 📚[Moya Verónica](https://www.google.com/search?q=docs/capturas/Veronica%2520Moya.pdf)
 
