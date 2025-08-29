@@ -1,7 +1,7 @@
-Estructura del Sitio y Plan de Menú
+
 Esta sección define la arquitectura de la información del sitio web, asegurando una navegación clara y lógica para el usuario.
 
-1. Mapa del Sitio
+## 1. Mapa del Sitio
 El sitio se compondrá de las siguientes páginas principales:
 
 /inicio: Página de bienvenida. Será la página estática principal del sitio.
@@ -18,7 +18,7 @@ El sitio se compondrá de las siguientes páginas principales:
 
 /tienda: Página opcional para mostrar servicios o productos con WooCommerce.
 
-2. Menú de Navegación Principal
+## 2. Menú de Navegación Principal
 El menú principal, visible en la cabecera del sitio, tendrá la siguiente estructura jerárquica:
 
 Inicio
