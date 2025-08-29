@@ -61,7 +61,7 @@ El desarrollo se guiará por una metodología de Sprints, comenzando con la conf
 ## Capturas
 Evidencia de la configuración del entorno de desarrollo de cada integrante.
 
-📚 Ale Corva | [Abrir](https://drive.google.com/drive/folders/1Y7BdehhdzzcflBqZJv_Oh8yFk746eW-W?usp=share_link) |
+📚[Alejandro Corvalan](https://drive.google.com/drive/folders/1Y7BdehhdzzcflBqZJv_Oh8yFk746eW-W?usp=share_link)
 
 📚[Guillén Jonathan](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/Jonathan%20Eduardo%20Guill%C3%A9n.pdf)
 
