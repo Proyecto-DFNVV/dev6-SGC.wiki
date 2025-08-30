@@ -67,7 +67,7 @@ Evidencia de la configuración del entorno de desarrollo de cada integrante.
 
 📚[Moya Verónica](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/Moya%20Veronica%20Sprint%200.pdf)
 
-📚[Ruzzi Valeria](https://www.google.com/search?q=docs/capturas/Valeria%2520Ruzzi.pdf)
+📚[Ruzzi Valeria](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/ValeriaRuzzi.pdf)
 
 📚[Salvo Daniela](https://github.com/Proyecto-DFNVV/dev6-SGC/blob/main/docs/Capturas/Daniela%20Paola%20Salvo%20Sprint%200.pdf)
 
