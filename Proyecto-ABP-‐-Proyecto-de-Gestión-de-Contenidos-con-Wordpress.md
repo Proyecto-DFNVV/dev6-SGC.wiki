@@ -64,3 +64,8 @@ El producto final será un sitio web de portafolio totalmente funcional, publica
 - Instituto Superior Politécnico de Córdoba. (2025). Introducción a los sistemas de gestión de contenidos. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura Superior en Desarrollo web y aplicaciones móviles.
 
 - Instituto Superior Politécnico de Córdoba. (2025). WordPress básico. [Apunte de cátedra]. Plataforma Sistemas de Gestión de Contenidos de la Tecnicatura Superior en Desarrollo web y aplicaciones móviles.
+
+
+[LINK A POSTER:](https://www.canva.com/design/DAG1VkeDXc4/nmj_8c3XkO-XewYY2EbM-Q/edit?utm_content=DAG1VkeDXc4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[LINK A ESTRUCTURA:](https://docs.google.com/document/d/1eaucxnebGiEv0Fw1l2UfURaz40HTlLYq/edit?usp=sharing&ouid=111534329684179903685&rtpof=true&sd=true)
+ 
